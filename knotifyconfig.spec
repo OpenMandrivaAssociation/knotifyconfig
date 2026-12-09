@@ -24,6 +24,7 @@ BuildRequires: cmake(Qt5TextToSpeech)
 BuildRequires: cmake(KF5DocTools)
 BuildRequires: cmake(ECM)
 BuildRequires: extra-cmake-modules-plasma5
+BuildRequires: cmake(Qt5LinguistTools)
 BuildRequires: cmake(Qt5)
 BuildRequires: cmake(Phonon4Qt5)
 BuildRequires: cmake(KF5Completion)
